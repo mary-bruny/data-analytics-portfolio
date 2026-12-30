@@ -53,7 +53,7 @@ Each row represents an individual product entry within an order.
 The initial dataset suggests that:
 
 - Most orders originate from the United States.
-- Office Supplies is one of the product categories represented in the dataset.
+- Office Supplies are one of the most popular product categories represented in the dataset.
 - Discounts vary between products and transactions.
 
 These observations should be confirmed through the data analysis before drawing final conclusions.
